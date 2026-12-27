@@ -1,3 +1,14 @@
+# Project-specific ignores
+.gradle/
+**/build/
+local.properties
+*.iml
+.idea/
+.DS_Store
+captures/
+.externalNativeBuild/
+.cxx/
+
 # Logs
 logs
 *.log
